@@ -1,0 +1,14 @@
+{
+  "name": "eventease-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EventEase College Event Management Platform (React + Express + MongoDB)",
+  "scripts": {
+    "install:server": "npm install --prefix server",
+    "install:client": "npm install --prefix client",
+    "setup": "npm run install:server && npm run install:client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build:client": "npm run build --prefix client"
+  }
+}
